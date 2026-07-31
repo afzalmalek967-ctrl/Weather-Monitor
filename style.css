@@ -1,0 +1,290 @@
+/* Google Font */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#00b4db,#033140);
+    overflow-y:auto;
+    padding:20px;
+}
+
+/* Main Card */
+
+.container{ 
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.weather-card{
+
+    position:relative;
+
+    width:420px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    color:rgb(0, 0, 0);
+
+    text-align:center;
+
+    box-shadow:0 8px 32px rgba(0,0,0,.25);
+
+    overflow:hidden;
+
+}
+
+/* Watermark background */
+
+.weather-card::before{
+
+    content:"";
+   
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:280px;
+
+    height: 400px;
+
+    background:url("college-logo.png") no-repeat center;
+
+    background-size:contain;
+
+    opacity:0.15;
+
+    pointer-events:none;
+
+    z-index:0;
+
+}
+
+
+/* Heading */
+
+.weather-card h1{
+
+    font-size:32px;
+
+    margin-bottom:25px;
+
+}
+
+/* Search Box */
+
+.search-box{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    height:50px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:50px;
+
+    padding:0 20px;
+
+    font-size:17px;
+
+}
+
+.search-box input:hover{
+
+        transform:translateY(-6px);
+        background-color: #4d1f1f79;
+        transform:scale(1.08);
+        color: aliceblue;
+}
+
+.search-box button{
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    background:white;
+
+    transition:.3s;
+
+}
+
+.search-box button:hover{
+
+    background:#02093f;
+    color:white;
+    transform:scale(1.08);
+    transform:translateY(-6px);
+
+}
+
+/* Weather */
+
+.weather{
+
+    margin-top:30px;
+}
+
+.weather img{
+
+    width:140px;
+    height:140px;
+}
+
+.weather h2{
+
+    font-size:60px;
+    margin-top:10px;
+
+}
+
+.weather h3{
+
+    font-size:30px;
+    margin-top:10px;
+
+}
+
+.weather p{
+
+    font-size:20px;
+
+    margin-top:8px;
+
+}
+
+/* Details */
+
+.details{
+
+    margin-top:35px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+}
+
+.details div{
+
+    background:rgba(255, 255, 255, 0.271);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    transition:.3s;
+
+}
+
+.details div:hover{
+
+    transform:translateY(-6px);
+
+    background:rgba(198, 125, 118, 0.755);
+
+}
+
+.details i{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+}
+
+.details p{
+
+    font-size:16px;
+
+    margin-bottom:8px;
+
+}
+
+.details span{
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+.weather-card{
+
+    width:100%;
+
+    padding:20px;
+
+}
+
+.weather h2{
+
+    font-size:45px;
+
+}
+
+.weather h3{
+
+    font-size:24px;
+
+}
+
+.details{
+
+    grid-template-columns:1fr;
+
+}
+
+}
